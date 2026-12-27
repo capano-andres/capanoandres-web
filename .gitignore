@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Herramientas de Claude, solo en esta compu
+.claude/
+.mcp.json

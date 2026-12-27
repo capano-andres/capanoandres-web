@@ -1,33 +1,29 @@
-import React from 'react';
-import Header from './components/Header';
 import Hero from './components/Hero';
-import Problem from './components/Problem';
-import Solution from './components/Solution';
-import Benefits from './components/Benefits';
+import Services from './components/Services';
+import Process from './components/Process';
 import Contact from './components/Contact';
-import ScrollToTop from './components/ScrollToTop';
 
 function App() {
   return (
-    <div className="font-['Inter',_system-ui,_sans-serif] min-h-screen bg-[#F7F9FC] text-[#2D3748]">
-      <Header />
-
+    <>
       <main>
         <Hero />
-        <Problem />
-        <Solution />
-        <Benefits />
+        <Services />
+        <Process />
         <Contact />
       </main>
 
-      <footer className="bg-[#1A202C] py-8 text-center text-white/50 text-sm">
-        <div className="max-w-7xl mx-auto px-6">
-          <p>© {new Date().getFullYear()} Capano Andrés. Transformando datos en decisiones.</p>
+      <footer className="bg-bosque text-white/85 border-t border-white/20">
+        <div className="max-w-6xl mx-auto px-5 lg:px-8 py-8 flex flex-wrap items-center justify-between gap-x-10 gap-y-3">
+          <p>
+            <strong className="font-semibold text-white">Andrés Nicolás Capano</strong>
+            <br />
+            Software a medida con inteligencia artificial. Buenos Aires, Argentina.
+          </p>
+          <a className="inline-flex items-center min-h-11 underline underline-offset-4 hover:text-white" href="/privacidad">Política de privacidad de Panel de Mensajes</a>
         </div>
       </footer>
-
-      <ScrollToTop />
-    </div>
+    </>
   );
 }
 
