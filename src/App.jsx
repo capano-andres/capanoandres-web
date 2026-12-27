@@ -20,7 +20,7 @@ function App() {
             <br />
             Sistemas a medida para empresas.
           </p>
-          <a className="inline-flex items-center min-h-11 underline underline-offset-4 hover:text-white" href="/privacidad">Política de privacidad de Panel de Mensajes</a>
+          <a className="inline-flex items-center min-h-11 underline underline-offset-4 hover:text-white" href="/privacidad">Política de privacidad de Contestado</a>
         </div>
       </footer>
     </>
