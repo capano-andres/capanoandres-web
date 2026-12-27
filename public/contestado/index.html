@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contestado: los mensajes de tu empresa en un solo lugar</title>
+<meta name="description" content="Bandeja compartida para que el equipo de una empresa vea y responda los mensajes de sus números de WhatsApp Business.">
+<link rel="icon" href="/contestado/icono.svg" type="image/svg+xml">
+<style>
+  :root { --tinta: #17263a; --tenue: #4a5a6c; --linea: #c9d2da; --fondo: #e9edf0; --enlace: #0b5f80; --espera: #f7c600; --senal: Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--tinta); font: 18px/1.6 "Segoe UI", system-ui, sans-serif; }
+  h1, h2, h3, p, ul { margin: 0; padding: 0; }
+  h1, h2, h3, .marca { font-family: var(--senal); line-height: 1.15; text-wrap: balance; }
+  .ancho { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  header { background: var(--tinta); color: #fff; padding-bottom: 190px; }
+  .barra { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+  .marca { font-size: 26px; font-weight: 700; }
+  header a { color: #fff; display: inline-flex; align-items: center; min-height: 44px; }
+  h1 { font-size: clamp(36px, 6vw, 60px); max-width: 17ch; margin-top: 48px; }
+  .bajada { max-width: 56ch; margin-top: 20px; font-size: 20px; color: #d5dee8; }
+  .panel { display: block; width: 100%; height: auto; margin-top: -140px; border-radius: 8px; box-shadow: 0 16px 40px rgb(23 38 58 / .28); }
+  .nota { margin-top: 12px; font-size: 15px; color: var(--tenue); }
+  h2 { font-size: 34px; }
+  section { padding: 72px 0 0; }
+  .recorrido { list-style: none; margin-top: 32px; max-width: 720px; }
+  .recorrido li { position: relative; padding: 0 0 34px 54px; }
+  .recorrido li::before { content: ""; position: absolute; left: 4px; top: 4px; width: 24px; height: 24px; border-radius: 50%; background: var(--tinta); z-index: 1; }
+  .recorrido li:first-child::before { background: var(--espera); }
+  .recorrido li:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: 16px; bottom: -8px; width: 6px; background: var(--tinta); }
+  h3 { font-size: 22px; margin-bottom: 4px; }
+  .texto { max-width: 65ch; margin-top: 16px; }
+  .ingles { margin-top: 72px; padding: 64px 0; background: #fff; }
+  a { color: var(--enlace); }
+  :focus-visible { outline: 3px solid var(--espera); outline-offset: 3px; }
+  footer { padding: 36px 0 56px; background: #fff; border-top: 1px solid var(--linea); font-size: 16px; color: var(--tenue); }
+  footer p + p { margin-top: 8px; }
+  @media (max-width: 640px) { body { font-size: 17px; } header { padding-bottom: 90px; } .panel { margin-top: -60px; } h1 { margin-top: 28px; } h2 { font-size: 28px; } section { padding-top: 52px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="ancho">
+    <div class="barra"><span class="marca">Contestado</span><a href="#english" lang="en">English</a></div>
+    <h1>Que ningún cliente quede sin respuesta</h1>
+    <p class="bajada">Contestado junta en una sola pantalla los mensajes de los números de WhatsApp Business de tu empresa. Todo el equipo los ve y puede responder desde la computadora.</p>
+  </div>
+</header>
+<main>
+  <div class="ancho">
+    <img class="panel" src="/contestado/panel.webp" width="1860" height="1162" alt="Pantalla de Contestado: a la izquierda, las conversaciones ordenadas por tiempo de espera; a la derecha, la conversación con un cliente.">
+    <p class="nota">Pantalla de demostración con datos inventados.</p>
+    <section>
+      <h2>Del mensaje a la respuesta</h2>
+      <ul class="recorrido">
+        <li><h3>Llega el mensaje</h3><p>Cada número tiene su letra y su color. Primero aparece quien espera hace más tiempo.</p></li>
+        <li><h3>Alguien se hace cargo</h3><p>Cada conversación se puede asignar a una persona, así dos no responden lo mismo.</p></li>
+        <li><h3>Se responde</h3><p>Con texto, un archivo o un 👍. El cliente lo recibe en su WhatsApp.</p></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Una instalación para cada empresa</h2>
+      <p class="texto">Cada empresa tiene su propia instalación, con su base de datos y sus usuarios. Los números siguen siendo de la empresa, que autoriza la conexión. Contestado usa la API oficial de WhatsApp Business Platform.</p>
+      <p class="texto">Todavía no hay registro abierto. Para consultar, escribí a <a href="mailto:capanoandres@outlook.com?subject=Contestado">capanoandres@outlook.com</a>.</p>
+    </section>
+  </div>
+  <div class="ingles" id="english" lang="en">
+    <div class="ancho">
+      <h2>About Contestado</h2>
+      <p class="texto">Contestado is a shared inbox for businesses that use the WhatsApp Business Platform. The staff of a business can read the messages sent to its numbers, see who has been waiting the longest, assign each conversation to a person, and reply with text, files or reactions.</p>
+      <p class="texto">Each business gets its own private installation, with its own database and users. The business keeps ownership of its numbers and authorizes the connection. There is no public sign-up yet.</p>
+      <p class="texto">Contact: <a href="mailto:capanoandres@outlook.com?subject=Contestado">capanoandres@outlook.com</a>. Read our <a href="/privacidad#english">privacy policy</a> or learn <a href="/privacidad#data-deletion">how to request data deletion</a>.</p>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="ancho">
+    <p>Contestado es una aplicación de Andrés Nicolás Capano. <a href="/privacidad">Política de privacidad</a></p>
+    <p>WhatsApp es una marca de Meta. Contestado no pertenece a Meta.</p>
+  </div>
+</footer>
+</body>
+</html>
