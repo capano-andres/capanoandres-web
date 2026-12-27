@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-// Ejemplos con datos inventados y respuestas escritas a mano: acá no corre ninguna IA.
+// Ejemplos con datos inventados y respuestas escritas a mano: acá no hay ningún sistema real detrás.
 const CASOS = [
     {
         nombre: 'Un pedido',

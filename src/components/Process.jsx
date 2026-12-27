@@ -1,13 +1,13 @@
 const PASOS = [
     ['Miro cómo trabajan', 'Me mostrás las tareas del día y qué les lleva más tiempo. Esta consulta es gratuita.'],
-    ['Te digo dónde conviene la IA', 'Y dónde no: a veces alcanza con un programa común, más simple y más barato.'],
+    ['Te digo qué conviene hacer', 'A veces hace falta un sistema nuevo. Otras alcanza con conectar lo que ya tienen.'],
     ['Construyo una primera parte', 'Empezamos por una tarea concreta, para que la usen y me digan qué cambiar.'],
     ['Seguimos con lo que sirvió', 'Ajusto, sumo tareas y acompaño al equipo mientras lo incorpora.'],
 ];
 const CRITERIOS = [
-    ['La última palabra es de una persona', 'La IA se equivoca. Lo importante se revisa antes de enviarse o cargarse.'],
+    ['La última palabra es de una persona', 'El sistema prepara el trabajo. Lo importante se revisa antes de enviarse o cargarse.'],
     ['Sabés adónde van tus datos', 'Antes de empezar te digo qué información usa el sistema, con qué servicios y para qué.'],
-    ['El costo se habla al principio', 'Los servicios de IA se pagan por uso. Lo estimamos antes de construir.'],
+    ['El costo se habla al principio', 'Si el sistema usa servicios pagos, como los de inteligencia artificial, lo estimamos antes de construir.'],
 ];
 
 export default function Process() {
@@ -31,7 +31,7 @@ export default function Process() {
             </section>
 
             <section className="max-w-6xl mx-auto px-5 lg:px-8 py-16 lg:py-24">
-                <h2 className="text-3xl sm:text-5xl font-bold tracking-[-0.02em] mb-8 lg:mb-12 max-w-[18ch]">Usar IA sin perder el control</h2>
+                <h2 className="text-3xl sm:text-5xl font-bold tracking-[-0.02em] mb-8 lg:mb-12 max-w-[18ch]">El control lo tenés vos</h2>
                 <div className="grid lg:grid-cols-[1.4fr_1fr] gap-10 lg:gap-16">
                     <div>
                         <h3 className="text-2xl sm:text-4xl font-bold tracking-[-0.015em] text-accion mb-3 max-w-[18ch]">{CRITERIOS[0][0]}</h3>

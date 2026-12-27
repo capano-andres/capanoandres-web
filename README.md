@@ -1,10 +1,10 @@
-# Andrés Capano: socio de IA y software a medida
+# Andrés Capano: sistemas a medida
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-Web personal de Andrés Capano: software a medida con inteligencia artificial para empresas. La demostración de la portada usa datos inventados y respuestas preparadas; no llama a ninguna IA.
+Web personal de Andrés Capano: sistemas a medida para empresas. La demostración de la portada usa datos inventados y respuestas preparadas.
 
 ## 🛠️ Stack Tecnológico
 - **Frontend Framework:** React 19
@@ -49,5 +49,5 @@ npm run build
 ```
 
 ## 📩 Contacto
-**Andrés Capano** - *Software a medida con IA*
+**Andrés Capano** - *Sistemas a medida*
 - [Mail](mailto:capanoandres@outlook.com)

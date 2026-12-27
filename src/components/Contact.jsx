@@ -66,7 +66,7 @@ export default function Contact() {
                 <div>
                     <h2 className="text-3xl sm:text-5xl font-bold tracking-[-0.02em] mb-5">Contame qué querés resolver</h2>
                     <p className="text-lg leading-relaxed text-white/85 max-w-[48ch]">
-                        No hace falta que sepas de IA: con un par de líneas alcanza. La consulta es gratuita. Si preferís, escribime directo a{' '}
+                        No hace falta que sepas de sistemas: con un par de líneas alcanza. La consulta es gratuita. Si preferís, escribime directo a{' '}
                         <a className="text-claro underline underline-offset-4" href={`mailto:${MAIL}`}>{MAIL}</a>.
                     </p>
                 </div>

@@ -18,7 +18,7 @@ function App() {
           <p>
             <strong className="font-semibold text-white">Andrés Nicolás Capano</strong>
             <br />
-            Software a medida con inteligencia artificial. Buenos Aires, Argentina.
+            Sistemas a medida para empresas.
           </p>
           <a className="inline-flex items-center min-h-11 underline underline-offset-4 hover:text-white" href="/privacidad">Política de privacidad de Panel de Mensajes</a>
         </div>
